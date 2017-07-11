@@ -14,8 +14,11 @@ There are 2 type of tab style vertical and horizontal (similar to what WooCommer
 `"tab_style"   => "classic"`
 ##### icon 
 The CMB2 Tabs supports all the icons from Dashicons (the default icon font for WordPress admin area) and can also add images as an Icon
+`"icon"  => "dashicons-share"`
+
 ##### show_on_cb
 It also support 'show_on_cb' cmb2 callback filter for conditional purpose.  
+`"show_on_cb"  => "yourprefix_show_if_front_page"`
 
 ```php
 // Classic CMB2 declaration
