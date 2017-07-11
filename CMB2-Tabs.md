@@ -12,6 +12,11 @@ ____
 There are 2 type of tab style vertical and horizontal (similar to what WooCommerce does)
 `"tab_style"   => "default"`
 `"tab_style"   => "classic"`
+
+##### Label
+Navigation label of tab.
+`"label"  => "Contact"` 
+
 ##### icon 
 The CMB2 Tabs supports all the icons from Dashicons (the default icon font for WordPress admin area) and can also add images as an Icon
 `"icon"  => "dashicons-share"`
