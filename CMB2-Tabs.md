@@ -59,3 +59,21 @@ $cmb_demo->add_field( array(
 	'render_row_cb' => array( 'CMB2_Tabs', 'tabs_render_row_cb' ),
 ) );
 ```
+
+##### Add Group Fields in tabs
+```php
+// Add new field
+$cmb_demo->add_field( array(
+        'id'          => 'wiki_test_repeat_group',
+        'type'        => 'group',
+        'description' => __( 'Generates reusable form entries', 'cmb2_tabs' ),
+        'tab'  => 'note',
+        'render_row_cb' => array('CMB2_Tabs', 'tabs_render_group_row_cb'),
+        'options'     => array(
+            'group_title'   => __( 'Entry {#}', 'cmb2_tabs' ), 
+            'add_button'    => __( 'Add Another Entry', 'cmb2_tabs' ),
+            'remove_button' => __( 'Remove Entry', 'cmb2_tabs' ),
+            'sortable'      => true, 
+        ),
+) );
+```
