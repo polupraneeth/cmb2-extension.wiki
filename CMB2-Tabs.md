@@ -47,7 +47,6 @@ $cmb = new_cmb2_box( array(
 ```
 ### `field`
 ##### Add fields to tabs
-have to add 'tab' and 'render_row_cb' to add the field into tab
 ```php
 // Add new field
 $cmb_demo->add_field( array(
@@ -56,7 +55,6 @@ $cmb_demo->add_field( array(
 	'id'   => $prefix . 'textmedium',
 	'type' => 'text_medium',
 	'tab'  => 'contact',
-	'render_row_cb' => array( 'CMB2_Tabs', 'tabs_render_row_cb' ),
 ) );
 ```
 
@@ -68,7 +66,6 @@ $cmb_demo->add_field( array(
         'type'        => 'group',
         'description' => __( 'Generates reusable form entries', 'cmb2_tabs' ),
         'tab'  => 'note',
-        'render_row_cb' => array('CMB2_Tabs', 'tabs_render_group_row_cb'),
         'options'     => array(
             'group_title'   => __( 'Entry {#}', 'cmb2_tabs' ), 
             'add_button'    => __( 'Add Another Entry', 'cmb2_tabs' ),
