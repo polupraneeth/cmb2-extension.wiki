@@ -61,27 +61,30 @@ function cmb2_sample_metaboxes() {
 	/**
 	 * Initiate the metabox
 	 */
-	$cmb_extension = new_cmb2_box( array(
-		'id'            => 'test_metabox',
-		'title'         => __( 'Test Metabox', 'cmb2-ext' ),
-		'object_types'  => array( 'page', ), // Post type
-		'context'       => 'normal',
-		'priority'      => 'high',
-		'show_names'    => true, // Show field names on the left
+	$cmb_ext_demo = new_cmb2_box( array(
+		'id'            => $prefix . 'metabox',
+		'title'         => esc_html__( 'Test Metabox', 'cmb2-ext' ),
+		'object_types'  => array( 'page' ), // Post type
+		// 'show_names' => true, // Show field names on the left
 		// 'cmb_styles' => false, // false to disable the CMB stylesheet
-		// 'closed'     => true, // Keep the metabox closed by default
+		'tabs'      => array(
+            'general'  => array(
+                'label' => __('General', 'cmb2-ext'),
+                'icon'  => 'dashicons-list-view', // Dashicon
+            )
+        ),
 	) );
 
 	
-	// Email text field
-	$cmb_extension->add_field( array(
-		'name' => __( 'Test Text Email', 'cmb2-ext' ),
-		'desc' => __( 'field description (optional)', 'cmb2-ext' ),
-		'id'   => 'yourprefix_email',
-		'type' => 'text_email',
-		// 'repeatable' => true,
-	) );
-
+	// Switch Button
+	$cmb_ext_demo->add_field( array(
+           'name'             => esc_html__( 'Switch Button', 'cmb2-ext' ),
+           'desc'             => esc_html__('Field description (optional)','cmb2-ext'),
+           'id'               => $prefix . 'switch_button',
+           'type'	           => 'switch_button',
+           'tab'  			   => 'general',
+           'default'          => 'off' //If it's checked by default 
+         ) );
 	// Add other metaboxes as needed
 
 }
