@@ -7,8 +7,8 @@ To see examples for how to define your prefixes, as well as examples of the fiel
 [![video overview of what you will get with the `example-functions.php` file](images/example-functions-screenshot.jpg)](https://www.youtube.com/watch?v=QP3N8_q75Ik)
 
 ## Types:
-1. [`title`](#title) An arbitrary title field *
-1. [`text`](#text)
+1. [`content_wrap_style_editor`](#Content Wrap)
+1. [`switch_button`](#Switch Button)
 
 #### More Info
 * [Create your own field type](https://github.com/CMB2/CMB2/wiki/Adding-your-own-field-types)
@@ -20,42 +20,47 @@ To see examples for how to define your prefixes, as well as examples of the fiel
 <br>
 <br>
 
-### `title`
+### `content_wrap_style_editor`
 ____
-A large title (useful for breaking up sections of fields in metabox). Example:
-![Screenshot of title CMB field type](images/screenshot_title.jpg)
+Custom field for CMB2 to store a content wrap values (padding, margin or border width). Example:
+![Screenshot of title CMB field type](images/fields/screenshot_content_wrap_style_editor.jpg)
 
 ```php
-$cmb->add_field( array(
-	'name' => 'Test Title',
-	'desc' => 'This is a title description',
-	'type' => 'title',
-	'id'   => 'wiki_test_title'
+$cmb_ext_demo->add_field( array(
+	'name'          => esc_html__( 'Content Wrap', 'cmb2-ext' ),
+	'desc'          => esc_html__( 'Field description (optional)', 'cmb2-ext' ),
+	'id'            => 'content_wrap',
+	'type'          => 'content_wrap_style_editor',
+	// Custom units (units by default are 'px', '%' and 'em'
+	'units'     => array(
+		'px' => 'px',
+		'%' => '%',
+	)
 ) );
 ```
 ##### CSS Field Class:
-`cmb-type-title`
+`cmb2-content-wrap`
 <br>
 <br>
 <br>
 
-### `text`
+### `switch_button`
 ____
-Standard text field (large). Example:
-![Screenshot of text CMB field type](images/screenshot_text.jpg)
+Custom Switch Button. Example:
+![Screenshot of text CMB field type](images/fields/screenshot_switch_button.jpg)
 
 ```php
-$cmb->add_field( array(
-	'name'    => 'Test Text',
-	'desc'    => 'field description (optional)',
-	'default' => 'standard value (optional)',
-	'id'      => 'wiki_test_text',
-	'type'    => 'text',
+$cmb_ext_demo->add_field( array(
+    'name'             => esc_html__( 'Switch Button', 'cmb2-ext' ),
+    'desc'             => esc_html__('Field description (optional)','cmb2-ext'),
+    'id'               => 'switch_button',
+    'type'	       => 'switch_button',
+    'default'          => 'off' //If it's checked by default 
 ) );
 ```
 
 ##### CSS Field Class:
-`cmb-type-text`
+`cmb2-ext-switch`
 <br>
 <br>
 <br>
