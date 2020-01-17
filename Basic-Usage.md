@@ -6,9 +6,6 @@
 - [Getting Started](#getting-started)
 - [Create a metabox](#create-a-metabox)
 - [Creating the metabox using a plugin](#creating-the-metabox-using-a-plugin)
-- [Display the Metadata](#display-the-metadata)
-- [Adding metaboxes to user profile](#adding-metaboxes-to-user-profile)
-- [Caveats for bundling and including CMB2 Extension.](#caveats-for-bundling-and-including-cmb2)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
