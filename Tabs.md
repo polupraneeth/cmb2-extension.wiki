@@ -52,9 +52,6 @@ Example:
     ));     
 
 ```
-<br>
-<br>
-<br>
 
 ##### Classic Style. 
 Example:
@@ -98,9 +95,6 @@ Example:
         'tab' => 'contact',
     ));
 ```
-<br>
-<br>
-<br>
 
 ##### Add Group Fields in tabs
 
