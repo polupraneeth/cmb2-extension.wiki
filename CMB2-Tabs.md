@@ -7,7 +7,7 @@ Note that all the id fields should have proper prefixes. It's a good practice to
 
 ### `setup`
 ____
-![Screenshot of title CMB tabs](https://ps.w.org/cmb2-tabs/assets/screenshot-3.PNG?rev=1702623)
+![Screenshot of title CMB tabs](images/tab/banne.png)
 ##### tab_style 
 There are 2 type of tab style vertical and horizontal (similar to what WooCommerce does)
 `"tab_style"   => "default"`
