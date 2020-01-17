@@ -15,5 +15,5 @@ Documentation:
 1. [Field Types](https://github.com/polupraneeth/cmb2-extension/wiki/Field-Types)
 	A breakdown of each of the field types included with CMB2.
 
-1. [CMB2 Tabs](https://github.com/polupraneeth/cmb2-extension/wiki/CMB2-Tabs)  
+1. [Tabs](https://github.com/polupraneeth/cmb2-extension/wiki/Tabs)  
 	Tabs setup guide
