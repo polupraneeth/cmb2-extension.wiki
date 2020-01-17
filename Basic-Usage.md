@@ -81,8 +81,8 @@ function cmb2_sample_metaboxes() {
            'name'             => esc_html__( 'Switch Button', 'cmb2-ext' ),
            'desc'             => esc_html__('Field description (optional)','cmb2-ext'),
            'id'               => $prefix . 'switch_button',
-           'type'	           => 'switch_button',
-           'tab'  			   => 'general',
+           'type'	      => 'switch_button',
+           'tab'  	      => 'general',
            'default'          => 'off' //If it's checked by default 
          ) );
 	// Add other metaboxes as needed
