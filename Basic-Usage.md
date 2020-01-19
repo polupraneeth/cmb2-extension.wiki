@@ -36,12 +36,12 @@ _Note: If you are installing the plugin from [WordPress.org](https://wordpress.o
  * (Update path to use cmb2 Extension, depending on the name of the folder.
  * Case-sensitive is important on some systems.)
  */
-require_once __DIR__ . '/cmb2-extension/cmb2_extension_bootstrap.php';
+require_once __DIR__ . '/cmb2-extension/init.php';
 ```
 
 **Notes:**  
 
-* `cmb2_extension_bootstrap.php` needs to be required _outside any hook_. It needs to be loaded as early as possible.
+* `init.php` needs to be required _outside any hook_. It needs to be loaded as early as possible.
 * Do not do any kind of conditional loading, e.g. `if ( ! class_exists....`. CMB_Extension will handle that.
 
 ### Create a metabox
