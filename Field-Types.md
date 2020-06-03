@@ -14,6 +14,7 @@ To see examples for how to define your prefixes, as well as examples of the fiel
 1. [`icon_select`](#icon_select)
 1. [`animation`](#animation)
 1. [`button_set`](#button_set)
+1. [`slider`](#slider)
 1. [`order`](#order)
 1. [`unit`](#unit)
 1. [`font`](#font)
@@ -293,6 +294,26 @@ Custom field for CMB2 ButtonSet. Example:
 <br>
 <br>
 <br>
+
+### `slider`
+____
+Custom field for CMB2 to store slider. Example:
+![Screenshot of title CMB field type](images/fields/screenshot_slider.jpg)
+
+```php
+    $cmb_ext_demo->add_field(array(
+        'name'        => esc_html__('Slide', 'cmb2-ext'),
+        'desc'        => esc_html__('Field description (optional)', 'cmb2-ext'),
+        'id'          => 'slide',
+        'tab'         => 'general',
+        'type'        => 'slider',
+        'min'         => '0',
+        'max'         => '200',
+        'step'        => '5',
+        'default'     => '0',
+        'value_label' => 'Value:',
+    ));
+```
 
 ### `order`
 ____
