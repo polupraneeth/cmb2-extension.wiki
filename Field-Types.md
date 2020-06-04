@@ -18,6 +18,7 @@ To see examples for how to define your prefixes, as well as examples of the fiel
 1. [`order`](#order)
 1. [`unit`](#unit)
 1. [`font`](#font)
+1. [`map`](#map)
 
 #### More Info
 * [Create your own field type](https://github.com/CMB2/CMB2/wiki/Adding-your-own-field-types)
@@ -396,6 +397,34 @@ CMB2 field type to allow pick a Google font. Example:
         }
     </style>'
 ```
+<br>
+<br>
+<br>
+
+### `map`
+____
+CMB2 field to allow select a Google Map type. Example:
+![Screenshot of title CMB field type](images/fields/screenshot_map.png)
+
+```php
+    $cmb_ext_demo->add_field( array(
+        'name'  => esc_html__('Location', 'cmb2-ext'),
+        'desc'  => esc_html__('Drag the marker to set the exact location', 'cmb2-ext'),
+        'id'    => 'location',
+        'tab'   => 'general',
+        'type'  => 'map',
+        // 'split_values' => true, // Save latitude and longitude as two separate fields
+    ) );
+```
+
+##### Google API Key: Define the key in your wp-config.php file.
+```php
+    /** Google API key. */
+    define('CMB_GOOGLE_API_KEY', 'KEY');
+```
+<br>
+<br>
+<br>
 
 ##### CSS Field Class:
 `cmb-ext-font`
