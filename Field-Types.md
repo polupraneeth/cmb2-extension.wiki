@@ -397,6 +397,9 @@ CMB2 field type to allow pick a Google font. Example:
         }
     </style>'
 ```
+
+##### CSS Field Class:
+`cmb-ext-font`
 <br>
 <br>
 <br>
@@ -422,12 +425,9 @@ CMB2 field to allow select a Google Map type. Example:
     /** Google API key. */
     define('CMB_GOOGLE_API_KEY', 'KEY');
 ```
-<br>
-<br>
-<br>
 
 ##### CSS Field Class:
-`cmb-ext-font`
+`cmb-ext-map`
 <br>
 <br>
 <br>
